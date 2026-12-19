@@ -7,7 +7,6 @@
 ### Added
 
 ### Changed
-- Upgrading IntelliJ from 2026.3.1 to 2026.3.2
 
 ### Deprecated
 
@@ -16,6 +15,12 @@
 ### Fixed
 
 ### Security
+
+## [1.2.3] - 2026-12-19
+
+### Changed
+
+- Upgrading IntelliJ from 2026.3.1 to 2026.3.2
 
 ## [1.2.2] - 2026-12-07
 
@@ -190,7 +195,8 @@
 - Upgrading IntelliJ from 2025.1.1 to 2025.1.2
 - Upgrading IntelliJ from 2025.1 to 2025.1.1
 
-[Unreleased]: https://github.com/ChrisCarini/rust-analyzer-lsp-intellij-plugin/compare/v1.2.2...HEAD
+[Unreleased]: https://github.com/ChrisCarini/rust-analyzer-lsp-intellij-plugin/compare/v1.2.3...HEAD
+[1.2.3]: https://github.com/ChrisCarini/rust-analyzer-lsp-intellij-plugin/compare/v1.2.2...v1.2.3
 [1.2.2]: https://github.com/ChrisCarini/rust-analyzer-lsp-intellij-plugin/compare/v1.2.1...v1.2.2
 [1.2.1]: https://github.com/ChrisCarini/rust-analyzer-lsp-intellij-plugin/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/ChrisCarini/rust-analyzer-lsp-intellij-plugin/compare/v1.1.5...v1.2.0
